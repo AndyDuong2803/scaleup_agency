@@ -3,15 +3,15 @@
 
   var logoSrc = "assets/data/Logo.jpg";
   var companyName = "Scale Up";
-  var companySuffix = "Solutions LLC";
-  var contactEmail = "contact@scaleup.vn";
-  var contactPhone = "+1 (555) 123-4567";
-  var contactPhoneHref = "+15551234567";
+  var companySuffix = "Marketing LLC";
+  var contactEmail = "support@scaleupmarketing.llc";
+  var contactPhone = "505-908-3992";
+  var contactPhoneHref = "+15059083992";
 
   var mainMenu = [
-    ["Trang chủ", "index.html"],
-    ["Dịch vụ", "services.html"],
-    ["Liên hệ", "contact.html"]
+    ["Home", "index.html"],
+    ["Service", "services.html"],
+    ["Contact", "contact.html"]
   ];
 
   var serviceLinks = [
@@ -81,10 +81,10 @@
       '<div class="su-footer__inner">',
       '<div class="su-footer__brand">',
       logoLinkHtml("su-footer__logo"),
-      "<p>Scale Up Solutions LLC đồng hành cùng doanh nghiệp Việt xây dựng website, SEO, nội dung, quảng cáo và thương hiệu theo hướng rõ mục tiêu, dễ đo lường và tập trung vào nhóm khách hàng thực sự phù hợp.</p>",
+      "<p>Scale Up Marketing LLC đồng hành cùng doanh nghiệp Việt xây dựng website, SEO, nội dung, quảng cáo và thương hiệu theo hướng rõ mục tiêu, dễ đo lường và tập trung vào nhóm khách hàng thực sự phù hợp.</p>",
       "</div>",
-      '<nav class="su-footer__nav" aria-label="Dịch vụ">',
-      '<h3 class="su-footer__title">Dịch vụ</h3>',
+      '<nav class="su-footer__nav" aria-label="Service">',
+      '<h3 class="su-footer__title">Service</h3>',
       '<ul class="su-footer__list">',
       serviceLinks.map(function (item) {
         return '<li><a href="' + item[1] + '">' + item[0] + "</a></li>";
@@ -92,11 +92,10 @@
       "</ul>",
       "</nav>",
       '<div class="su-footer__contact">',
-      '<h3 class="su-footer__title">Liên hệ</h3>',
+      '<h3 class="su-footer__title">Contact</h3>',
       '<a href="tel:' + contactPhoneHref + '">' + contactPhone + '</a>',
       '<a href="mailto:' + contactEmail + '">' + contactEmail + '</a>',
-      '<span><strong>Chi nhánh Hồ Chí Minh</strong><br/>Quận 1, Thành phố Hồ Chí Minh</span>',
-      '<span><strong>Chi nhánh Hà Nội</strong><br/>Quận Hoàn Kiếm, Thủ đô Hà Nội</span>',
+      '<span><strong>Address</strong><br/>1209 MOUNTAIN ROAD PL NE STE N ALBUQUERQUE, NM 87110</span>',
       "</div>",
       '<div class="su-footer__newsletter">',
       '<h3 class="su-footer__title">Nhận tư vấn</h3>',
@@ -109,11 +108,11 @@
       "</div>",
       "</div>",
       '<div class="su-footer__bottom">',
-      "<p>© 2026 Scale Up Solutions LLC. Tất cả quyền được bảo lưu.</p>",
+      "<p>© 2026 Scale Up Marketing LLC. Tất cả quyền được bảo lưu.</p>",
       '<div class="su-footer__legal">',
       '<a href="privacy-policy.html">Chính sách bảo mật</a>',
       '<a href="terms-conditions.html">Điều khoản sử dụng</a>',
-      '<a href="contact.html">Liên hệ</a>',
+      '<a href="contact.html">Contact</a>',
       "</div>",
       "</div>",
       "</footer>"
@@ -166,12 +165,12 @@
     return [
       '<form aria-label="Form liên hệ Scale Up" class="su-contact-form" data-scaleup-contact-form id="contact_us_form" method="post">',
       '<div class="su-contact-form__grid">',
-      '<div class="su-contact-form__field"><label for="su-name">Tên</label><input id="su-name" name="name" autocomplete="name" placeholder="John Doe" required type="text"/></div>',
-      '<div class="su-contact-form__field"><label for="su-phone">Số điện thoại</label><input id="su-phone" name="phone" autocomplete="tel" placeholder="(555) 123-4567" required type="tel"/></div>',
+      '<div class="su-contact-form__field"><label for="su-name">Name</label><input id="su-name" name="name" autocomplete="name" placeholder="John Doe" required type="text"/></div>',
+      '<div class="su-contact-form__field"><label for="su-phone">Phone</label><input id="su-phone" name="phone" autocomplete="tel" placeholder="(555) 123-4567" required type="tel"/></div>',
       '<div class="su-contact-form__field su-contact-form__field--wide"><label for="su-email">Email</label><input id="su-email" name="email" autocomplete="email" placeholder="john@example.com" required type="email"/></div>',
-      '<label class="su-contact-form__sms su-contact-form__field--wide"><input id="su-confirm" name="confirm" type="checkbox"/><span>Tôi đồng ý nhận tin nhắn SMS từ Scale Up Solutions LLC về hỗ trợ khách hàng và cập nhật dịch vụ. Tần suất tin nhắn có thể thay đổi. Có thể phát sinh phí tin nhắn và dữ liệu. Trả lời STOP để hủy nhận tin hoặc HELP để được hỗ trợ.</span></label>',
-      '<p class="su-contact-form__policy su-contact-form__field--wide">Xem <a href="privacy-policy.html">Chính sách bảo mật</a> và <a href="terms-conditions.html">Điều khoản sử dụng</a></p>',
-      '<div class="su-contact-form__actions su-contact-form__field--wide"><button type="submit">Gửi thông tin</button><span class="su-contact-form__status" hidden>Đã gửi thành công.</span></div>',
+      '<label class="su-contact-form__sms su-contact-form__field--wide"><input id="su-confirm" name="confirm" type="checkbox"/><span>I agree to receive SMS messages from Scale Up Marketing LLC regarding customer support and service updates. Message frequency may vary. Message and data charges may apply. Reply to STOP to unsubscribe or HELP for support.</span></label>',
+      '<p class="su-contact-form__policy su-contact-form__field--wide">View <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-conditions.html">Terms of Use</a></p>',
+      '<div class="su-contact-form__actions su-contact-form__field--wide"><button type="submit">Submit</button><span class="su-contact-form__status" hidden>Successfully sent.</span></div>',
       "</div>",
       "</form>"
     ].join("");
@@ -202,7 +201,7 @@
         if (status) {
           status.hidden = false;
         }
-        alert("Đã gửi thành công.");
+        alert("Successfully sent.");
         contact.reset();
       });
     }
@@ -218,7 +217,7 @@
           form.reportValidity();
           return;
         }
-        alert("Đã đăng ký thành công.");
+        alert("Registration successful.");
         form.reset();
       });
     });
@@ -325,45 +324,45 @@
 
     var privacy = [
       '<div class="su-legal">',
-      "<h1>Chính sách bảo mật</h1>",
-      "<p>Scale Up Solutions LLC tôn trọng quyền riêng tư của khách hàng và khách truy cập website. Chính sách này giải thích rõ chúng tôi thu thập thông tin nào, dùng vào việc gì và bạn có thể yêu cầu điều chỉnh ra sao.</p>",
-      "<h2>1. Thông tin chúng tôi thu thập</h2>",
-      "<p>Khi bạn gửi form liên hệ, đăng ký tư vấn hoặc trao đổi với Scale Up, chúng tôi có thể thu thập họ tên, email, số điện thoại, tên công ty, nhu cầu dịch vụ và nội dung bạn chủ động cung cấp.</p>",
-      "<p>Website cũng có thể ghi nhận một số dữ liệu kỹ thuật cơ bản như trình duyệt, trang đã xem và thời điểm truy cập để cải thiện trải nghiệm và bảo mật.</p>",
-      "<h2>2. Cách chúng tôi sử dụng thông tin</h2>",
-      "<ul><li>Liên hệ lại để tư vấn, báo giá hoặc hỗ trợ yêu cầu của bạn.</li><li>Đề xuất giải pháp marketing phù hợp với mục tiêu kinh doanh.</li><li>Cải thiện nội dung website, chất lượng dịch vụ và quy trình chăm sóc khách hàng.</li><li>Gửi thông tin cập nhật khi bạn đồng ý nhận email hoặc tin nhắn.</li></ul>",
-      "<h2>3. Chia sẻ thông tin</h2>",
-      "<p>Scale Up không bán thông tin cá nhân của bạn. Chúng tôi chỉ chia sẻ thông tin khi cần thiết để vận hành dịch vụ, tuân thủ pháp luật hoặc làm việc với nhà cung cấp hỗ trợ kỹ thuật theo phạm vi phù hợp.</p>",
-      "<p>Sự đồng ý nhận SMS, email hoặc thông tin liên hệ của bạn không được bán, cho thuê hoặc chia sẻ cho bên thứ ba để họ tự marketing.</p>",
-      "<h2>4. Bảo mật và lưu trữ</h2>",
-      "<p>Chúng tôi áp dụng các biện pháp hợp lý để bảo vệ dữ liệu khỏi truy cập trái phép, mất mát hoặc sử dụng sai mục đích. Thông tin chỉ được lưu trong thời gian cần thiết cho mục đích tư vấn, hỗ trợ, kế toán hoặc yêu cầu pháp lý.</p>",
-      "<h2>5. Quyền của bạn</h2>",
-      "<p>Bạn có thể yêu cầu xem, chỉnh sửa, ngừng nhận liên hệ marketing hoặc xóa thông tin cá nhân trong phạm vi pháp luật cho phép.</p>",
-      "<h2>6. Liên hệ</h2>",
-      '<p>Nếu có câu hỏi về quyền riêng tư, hãy gửi email đến <a href="mailto:' + contactEmail + '">' + contactEmail + '</a> hoặc gọi <a href="tel:' + contactPhoneHref + '">' + contactPhone + '</a>.</p>',
+      "<h1>Privacy Policy</h1>",
+      "<p>ScaleUp Marketing LLC respects the privacy of our customers and website visitors. This policy explains what information we collect, how we use it, and how you may request updates or changes.</p>",
+      "<h2>1. Information We Collect</h2>",
+      "<p>When you submit a contact form, request a consultation, or communicate with ScaleUp Marketing LLC, we may collect your name, email address, phone number, company name, service needs, and any details you choose to share with us.</p>",
+      "<p>Our website may also collect limited technical data such as browser type, pages visited, and access time to improve performance, user experience, and security.</p>",
+      "<h2>2. How We Use Information</h2>",
+      "<ul><li>To contact you about consultations, quotes, or support requests.</li><li>To recommend marketing solutions that fit your business goals.</li><li>To improve our website content, service quality, and customer care process.</li><li>To send updates when you have agreed to receive emails or text messages.</li></ul>",
+      "<h2>3. Sharing Information</h2>",
+      "<p>ScaleUp Marketing LLC does not sell your personal information. We only share information when necessary to deliver services, comply with legal requirements, or work with technical service providers within an appropriate scope.</p>",
+      "<p>Your consent to receive SMS messages, emails, or other contact from us is never sold, rented, or shared with third parties for their own marketing purposes.</p>",
+      "<h2>4. Security and Retention</h2>",
+      "<p>We apply reasonable safeguards to protect data against unauthorized access, loss, or misuse. Information is retained only for as long as needed for consulting, support, accounting, or legal compliance purposes.</p>",
+      "<h2>5. Your Rights</h2>",
+      "<p>You may request access to, correction of, deletion of, or marketing opt-out for your personal information to the extent permitted by applicable law.</p>",
+      "<h2>6. Contact</h2>",
+      '<p>If you have any privacy-related questions, please email <a href="mailto:' + contactEmail + '">' + contactEmail + '</a> or call <a href="tel:' + contactPhoneHref + '">' + contactPhone + '</a>.</p>',
       "</div>"
     ].join("");
 
     var terms = [
       '<div class="su-legal">',
-      "<h1>Điều khoản sử dụng</h1>",
-      "<p>Khi truy cập website hoặc gửi thông tin cho Scale Up Solutions LLC, bạn đồng ý với các điều khoản dưới đây. Nội dung được viết theo cách dễ hiểu để bạn nắm rõ quyền và trách nhiệm của mình.</p>",
-      "<h2>1. Phạm vi sử dụng website</h2>",
-      "<p>Website cung cấp thông tin về dịch vụ marketing, thiết kế website, SEO, nội dung, quảng cáo, mạng xã hội, video và thương hiệu. Bạn không được sử dụng website cho hành vi vi phạm pháp luật, phá hoại hệ thống hoặc xâm phạm quyền của bên khác.</p>",
-      "<h2>2. Thông tin bạn cung cấp</h2>",
-      "<p>Khi gửi form, bạn cần cung cấp thông tin chính xác để Scale Up có thể liên hệ và tư vấn phù hợp. Bạn chịu trách nhiệm với nội dung mình gửi qua website.</p>",
-      "<h2>3. Tư vấn, báo giá và hợp đồng dịch vụ</h2>",
-      "<p>Các thông tin trên website chỉ mang tính giới thiệu. Phạm vi công việc, thời gian triển khai, chi phí và cam kết cụ thể sẽ được xác nhận trong báo giá, đề xuất hoặc hợp đồng riêng giữa hai bên.</p>",
-      "<h2>4. Sở hữu trí tuệ</h2>",
-      "<p>Logo, nội dung, hình ảnh, bố cục và tài liệu trên website thuộc Scale Up hoặc bên cấp quyền tương ứng. Bạn không được sao chép, chỉnh sửa hoặc sử dụng lại cho mục đích thương mại nếu chưa có sự đồng ý bằng văn bản.</p>",
-      "<h2>5. Giới hạn trách nhiệm</h2>",
-      "<p>Scale Up cố gắng duy trì thông tin chính xác và website hoạt động ổn định, nhưng không bảo đảm website không phát sinh lỗi trong mọi trường hợp hoặc phù hợp với mọi mục đích riêng. Chúng tôi không chịu trách nhiệm cho thiệt hại phát sinh từ việc sử dụng sai thông tin trên website.</p>",
-      "<h2>6. Tin nhắn và email</h2>",
-      "<p>Nếu bạn để lại số điện thoại hoặc email, Scale Up có thể liên hệ để phản hồi yêu cầu, gửi thông tin tư vấn hoặc cập nhật liên quan. Bạn có thể yêu cầu dừng nhận bất cứ lúc nào.</p>",
-      "<h2>7. Thay đổi điều khoản</h2>",
-      "<p>Scale Up có thể cập nhật điều khoản khi cần. Phiên bản mới có hiệu lực khi được đăng trên website.</p>",
-      "<h2>8. Liên hệ</h2>",
-      '<p>Mọi câu hỏi về điều khoản sử dụng có thể gửi đến <a href="mailto:' + contactEmail + '">' + contactEmail + '</a> hoặc gọi <a href="tel:' + contactPhoneHref + '">' + contactPhone + '</a>.</p>',
+      "<h1>Terms of Use</h1>",
+      "<p>By accessing this website or submitting information to ScaleUp Marketing LLC, you agree to the terms below. This content is written in plain language so you can clearly understand your rights and responsibilities.</p>",
+      "<h2>1. Website Use</h2>",
+      "<p>This website provides information about marketing services, website design, SEO, content, advertising, social media, video, and branding. You may not use the website for unlawful activity, to disrupt systems, or to infringe the rights of others.</p>",
+      "<h2>2. Information You Provide</h2>",
+      "<p>When submitting a form, you must provide accurate information so ScaleUp Marketing LLC can contact you and respond appropriately. You are responsible for the content you submit through the website.</p>",
+      "<h2>3. Consultations, Quotes, and Service Agreements</h2>",
+      "<p>Information on this website is for general introduction purposes only. Project scope, timeline, pricing, and specific commitments will be confirmed in a separate quote, proposal, or service agreement between the parties.</p>",
+      "<h2>4. Intellectual Property</h2>",
+      "<p>The logos, content, images, layout, and materials on this website belong to ScaleUp Marketing LLC or the relevant licensors. You may not copy, modify, or reuse them for commercial purposes without prior written permission.</p>",
+      "<h2>5. Limitation of Liability</h2>",
+      "<p>ScaleUp Marketing LLC strives to keep website information accurate and the site operating reliably, but we do not guarantee that the website will be error-free in every circumstance or suitable for every specific purpose. We are not liable for damages resulting from misuse of the information on this website.</p>",
+      "<h2>6. Messages and Email</h2>",
+      "<p>If you provide a phone number or email address, ScaleUp Marketing LLC may contact you to respond to your request, share consultation details, or send relevant updates. You may opt out at any time.</p>",
+      "<h2>7. Changes to These Terms</h2>",
+      "<p>ScaleUp Marketing LLC may update these terms when necessary. The revised version becomes effective once published on the website.</p>",
+      "<h2>8. Contact</h2>",
+      '<p>If you have any questions about these terms of use, please email <a href="mailto:' + contactEmail + '">' + contactEmail + '</a> or call <a href="tel:' + contactPhoneHref + '">' + contactPhone + '</a>.</p>',
       "</div>"
     ].join("");
 
