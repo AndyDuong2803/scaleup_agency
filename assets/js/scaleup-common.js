@@ -2,7 +2,7 @@
   "use strict";
 
   var logoSrc = "assets/data/Logo.jpg";
-  var companyName = "Scale Up";
+  var companyName = "ScaleUp";
   var companySuffix = "Marketing LLC";
   var contactEmail = "support@scaleupmarketing.llc";
   var contactPhone = "505-908-3992";
@@ -10,18 +10,18 @@
 
   var mainMenu = [
     ["Home", "index.html"],
-    ["Service", "services.html"],
+    ["Services", "services.html"],
     ["Contact", "contact.html"]
   ];
 
   var serviceLinks = [
-    ["Thiết kế website", "website-design.html"],
+    ["Website Design", "website-design.html"],
     ["SEO Google", "seo.html"],
-    ["Sản xuất nội dung", "content-writing.html"],
-    ["Quản trị mạng xã hội", "social-media.html"],
-    ["Video marketing", "video.html"],
-    ["Quảng cáo trả phí", "paid-marketing.html"],
-    ["Xây dựng thương hiệu", "branding.html"]
+    ["Content Writing", "content-writing.html"],
+    ["Social Media Management", "social-media.html"],
+    ["Video Marketing", "video.html"],
+    ["Paid Marketing", "paid-marketing.html"],
+    ["Branding", "branding.html"]
   ];
 
   function normalizePath(path) {
@@ -81,10 +81,10 @@
       '<div class="su-footer__inner">',
       '<div class="su-footer__brand">',
       logoLinkHtml("su-footer__logo"),
-      "<p>Scale Up Marketing LLC đồng hành cùng doanh nghiệp Việt xây dựng website, SEO, nội dung, quảng cáo và thương hiệu theo hướng rõ mục tiêu, dễ đo lường và tập trung vào nhóm khách hàng thực sự phù hợp.</p>",
+      "<p>ScaleUp Marketing LLC helps businesses build websites, SEO, content, advertising, and brand systems with clear goals, measurable progress, and a focus on the customers who matter most.</p>",
       "</div>",
       '<nav class="su-footer__nav" aria-label="Service">',
-      '<h3 class="su-footer__title">Service</h3>',
+      '<h3 class="su-footer__title">Services</h3>',
       '<ul class="su-footer__list">',
       serviceLinks.map(function (item) {
         return '<li><a href="' + item[1] + '">' + item[0] + "</a></li>";
@@ -98,20 +98,20 @@
       '<span><strong>Address</strong><br/>1209 MOUNTAIN ROAD PL NE STE N ALBUQUERQUE, NM 87110</span>',
       "</div>",
       '<div class="su-footer__newsletter">',
-      '<h3 class="su-footer__title">Nhận tư vấn</h3>',
-      "<p>Để lại email để nhận gợi ý marketing phù hợp với giai đoạn hiện tại của doanh nghiệp.</p>",
+      '<h3 class="su-footer__title">Get a Consultation</h3>',
+      "<p>Leave your email to receive marketing ideas suited to your current stage of growth.</p>",
       '<form class="su-footer__newsletter-form" data-scaleup-newsletter>',
-      '<input name="name" autocomplete="name" placeholder="Họ và tên" type="text"/>',
-      '<input name="email" autocomplete="email" placeholder="Email của bạn" required type="email"/>',
-      '<button type="submit">Đăng ký</button>',
+      '<input name="name" autocomplete="name" placeholder="Full name" type="text"/>',
+      '<input name="email" autocomplete="email" placeholder="Your email" required type="email"/>',
+      '<button type="submit">Sign up</button>',
       "</form>",
       "</div>",
       "</div>",
       '<div class="su-footer__bottom">',
-      "<p>© 2026 Scale Up Marketing LLC. Tất cả quyền được bảo lưu.</p>",
+      "<p>© 2026 ScaleUp Marketing LLC. All rights reserved.</p>",
       '<div class="su-footer__legal">',
-      '<a href="privacy-policy.html">Chính sách bảo mật</a>',
-      '<a href="terms-conditions.html">Điều khoản sử dụng</a>',
+      '<a href="privacy-policy.html">Privacy Policy</a>',
+      '<a href="terms-conditions.html">Terms of Use</a>',
       '<a href="contact.html">Contact</a>',
       "</div>",
       "</div>",
@@ -163,12 +163,12 @@
 
   function contactFormHtml() {
     return [
-      '<form aria-label="Form liên hệ Scale Up" class="su-contact-form" data-scaleup-contact-form id="contact_us_form" method="post">',
+      '<form aria-label="ScaleUp contact form" class="su-contact-form" data-scaleup-contact-form id="contact_us_form" method="post">',
       '<div class="su-contact-form__grid">',
       '<div class="su-contact-form__field"><label for="su-name">Name</label><input id="su-name" name="name" autocomplete="name" placeholder="John Doe" required type="text"/></div>',
       '<div class="su-contact-form__field"><label for="su-phone">Phone</label><input id="su-phone" name="phone" autocomplete="tel" placeholder="(555) 123-4567" required type="tel"/></div>',
       '<div class="su-contact-form__field su-contact-form__field--wide"><label for="su-email">Email</label><input id="su-email" name="email" autocomplete="email" placeholder="john@example.com" required type="email"/></div>',
-      '<label class="su-contact-form__sms su-contact-form__field--wide"><input id="su-confirm" name="confirm" type="checkbox"/><span>I agree to receive SMS messages from Scale Up Marketing LLC regarding customer support and service updates. Message frequency may vary. Message and data charges may apply. Reply to STOP to unsubscribe or HELP for support.</span></label>',
+      '<label class="su-contact-form__sms su-contact-form__field--wide"><input id="su-confirm" name="confirm" type="checkbox"/><span>I agree to receive SMS messages from ScaleUp Marketing LLC regarding customer support and service updates. Message frequency may vary. Message and data charges may apply. Reply to STOP to unsubscribe or HELP for support.</span></label>',
       '<p class="su-contact-form__policy su-contact-form__field--wide">View <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-conditions.html">Terms of Use</a></p>',
       '<div class="su-contact-form__actions su-contact-form__field--wide"><button type="submit">Submit</button><span class="su-contact-form__status" hidden>Successfully sent.</span></div>',
       "</div>",
@@ -225,13 +225,13 @@
 
   function compactHomeServiceCards(section) {
     var summaries = {
-      "website-design.html": "Website chuyên nghiệp, chuẩn SEO, tối ưu trải nghiệm và hỗ trợ tăng chuyển đổi.",
-      "seo.html": "Tối ưu tìm kiếm để khách hàng dễ thấy bạn đúng lúc họ cần giải pháp.",
-      "paid-marketing.html": "Quảng cáo đa nền tảng, rõ ngân sách, dễ theo dõi và tối ưu hiệu quả.",
-      "social-media.html": "Xây dựng hình ảnh thương hiệu nhất quán trên các kênh mạng xã hội.",
-      "video.html": "Video ngắn gọn, dễ hiểu, giúp truyền tải thông điệp và tăng độ tin cậy.",
-      "content-writing.html": "Nội dung rõ ý, đúng giọng thương hiệu và hỗ trợ khách hàng ra quyết định.",
-      "branding.html": "Xây dựng nhận diện thương hiệu rõ ràng, khác biệt và dễ ghi nhớ."
+      "website-design.html": "Professional, SEO-ready websites built for stronger user experience and conversion.",
+      "seo.html": "Search optimization that helps customers find you when they need a solution.",
+      "paid-marketing.html": "Cross-platform advertising with clear budgets, tracking, and performance optimization.",
+      "social-media.html": "Consistent brand presence across the social channels your audience uses.",
+      "video.html": "Concise, clear video content that builds trust and communicates your message.",
+      "content-writing.html": "Clear, on-brand content that helps customers make confident decisions.",
+      "branding.html": "Distinct brand identity systems that are clear, memorable, and easy to recognize."
     };
 
     Array.prototype.slice.call(section.querySelectorAll(".elementor-column")).forEach(function (card) {
@@ -253,7 +253,7 @@
         return;
       }
 
-      text.innerHTML = '<p>' + summary + '</p><a href="' + href + '">Xem chi tiết →</a>';
+      text.innerHTML = '<p>' + summary + '</p><a href="' + href + '">View details -></a>';
     });
   }
 
@@ -370,27 +370,7 @@
   }
 
   function polishText() {
-    var replacements = {
-      "AGENCY MARKETING KỸ THUẬT SỐ CỦA BẠN": "MARKETING SỐ CHO DOANH NGHIỆP",
-      "KHÁM PHÁ NGAY": "NHẬN TƯ VẤN",
-      "LATEST BLOG POSTS": "BÀI VIẾT MỚI NHẤT",
-      "Read More »": "Xem thêm »",
-      "Content Writing (Sản xuất Nội dung)": "SẢN XUẤT NỘI DUNG & COPYWRITING",
-      "WEBSITES (TRANG WEB)": "THIẾT KẾ WEBSITE",
-      "STRATEGY SEO (CHIẾN LƯỢC SEO)": "SEO GOOGLE",
-      "RESEARCH": "NGHIÊN CỨU",
-      "SETUP CAMPAIGN": "THIẾT LẬP CHIẾN DỊCH",
-      "TESTING & OPTIMIZE": "THỬ NGHIỆM & TỐI ƯU",
-      "SCALE UP": "MỞ RỘNG HIỆU QUẢ",
-      "When you’re ready to launch, our team will manage everything and make sure your objectives are met.": "Khi kế hoạch sẵn sàng, đội ngũ Scale Up triển khai, theo dõi và tối ưu để mục tiêu không nằm trên giấy.",
-      "Why Brand Messaging Breaks — and How Content Workflows Fix It": "Vì sao thông điệp thương hiệu dễ rối và cách xây dựng nội dung nhất quán",
-      "How Scale Up Builds for a Future That Won’t Slow Down": "Scale Up chuẩn bị chiến lược marketing cho một thị trường thay đổi liên tục",
-      "The Attention Economy: Why Audience First is the Only Way to Win": "Kinh tế chú ý: vì sao phải đặt khách hàng làm trung tâm",
-      "You Don’t Have One Brand, You Have Eight Billion": "Thương hiệu của bạn được nhìn nhận khác nhau trong mắt từng khách hàng",
-      "The Industry Is Moving Faster Than Agencies Can Adapt Marketing is experiencing the fastest operational shift in its history. AI tools evolve weekly. Entire workflows": "Marketing thay đổi rất nhanh: công cụ AI, hành vi khách hàng và cách vận hành chiến dịch đều cần được cập nhật liên tục.",
-      "As marketers chase engagement with clickbait and short-term tactics, it’s easy to believe that the key to success is manipulation. Many agencies have fallen into": "Theo đuổi tương tác bằng chiêu trò ngắn hạn dễ làm thương hiệu mất niềm tin. Chiến lược tốt phải bắt đầu từ nhu cầu thật của khách hàng.",
-      "Your brand is not a single, unified entity; it is a complex, ever-evolving idea that lives in the minds of every person who encounters it.": "Thương hiệu không chỉ là logo hay màu sắc. Đó là cách mỗi khách hàng ghi nhớ, cảm nhận và kể lại về doanh nghiệp của bạn."
-    };
+    var replacements = {};
 
     var nodes = Array.prototype.slice.call(document.querySelectorAll("h1, h2, h3, h4, h5, a, button, p, span, div"));
     nodes.forEach(function (node) {
