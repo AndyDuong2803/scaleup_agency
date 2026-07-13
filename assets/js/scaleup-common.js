@@ -5,8 +5,8 @@
   var companyName = "ScaleUp";
   var companySuffix = "Marketing LLC";
   var contactEmail = "support@scaleupmarketing.llc";
-  var contactPhone = "505-908-3992";
-  var contactPhoneHref = "+15059083992";
+  var contactPhone = "505-226-9189";
+  var contactPhoneHref = "+5052269189";
 
   var mainMenu = [
     ["Home", "index.html"],
