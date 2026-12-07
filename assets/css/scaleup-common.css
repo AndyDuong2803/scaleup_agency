@@ -233,6 +233,22 @@ body {
   margin: 0;
 }
 
+.su-footer__attribution {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.su-footer__bottom p.su-footer__credit,
+.su-footer__bottom p.su-footer__credit a {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 12px;
+}
+
+.su-footer__bottom p.su-footer__credit a {
+  font-weight: 600;
+}
+
 .su-footer__legal {
   display: flex;
   flex-wrap: wrap;
